@@ -1,25 +1,40 @@
-// ignore: deprecated_member_use
-import 'package:flutter/material.dart';
+// ignore_for_file: unused_import
+
+import 'package:flutter_body_health_calculator_app/views/about_ui.dart';
 import 'package:flutter_body_health_calculator_app/views/home_ui.dart';
 import 'package:flutter_body_health_calculator_app/views/splash_screen_ui.dart';
 import 'package:google_fonts/google_fonts.dart';
-
+import 'package:material_ui/material_ui.dart';
+ 
+//--------------------------------------------------------------------
 void main() {
-  runApp(const FlutterBodyHealthCalculator());
+  runApp(
+    FlutterBodyHealthCalculator(),
+  );
 }
-
-class FlutterBodyHealthCalculator extends StatelessWidget {
+ 
+//---------------------------------------------------------------------
+class FlutterBodyHealthCalculator extends StatefulWidget {
   const FlutterBodyHealthCalculator({super.key});
-
+ 
+  @override
+  State<FlutterBodyHealthCalculator> createState() =>
+      _FlutterBodyHealthCalculatorState();
+}
+ 
+class _FlutterBodyHealthCalculatorState
+    extends State<FlutterBodyHealthCalculator> {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
+      home: HomeUi(),
       theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepOrange),
-        textTheme: GoogleFonts.kanitTextTheme(),
+        textTheme: GoogleFonts.kanitTextTheme(
+          Theme.of(context).textTheme,
+        ),
       ),
-      home: const SplashScreenUi(),
     );
   }
 }
+ 

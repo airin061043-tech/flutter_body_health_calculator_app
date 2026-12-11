@@ -53,7 +53,7 @@ class AboutUi extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 Image.network(
-                  'https://upload.wikimedia.org/wikipedia/commons/4/47/Logosau-02.png?utm_source=th.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled%27%27',
+                  'https://upload.wikimedia.org/wikipedia/commons/4/47/Logosau-02.png?utm_source=th.wikipedia.org&utm_campaign=index&utm_content=thumbnail_unscaled%27',
                   width: MediaQuery.of(context).size.width * 0.15,
                   height: MediaQuery.of(context).size.width * 0.15,
                   fit: BoxFit.cover,
@@ -83,5 +83,4 @@ class AboutUi extends StatelessWidget {
     );
   }
 }
- 
  
